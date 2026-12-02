@@ -1,3 +1,5 @@
+> **Dieser Stand ist abgelöst und offline.** Die Produktionsversion liegt unter https://github.com/Xonni-star/Wachtwerk-Pro.
+
 # Wachtwerk – Einsatzsteuerung (Web-MVP)
 
 Ein lokal lauffähiger, deutschsprachiger Browser-MVP für die Disposition eines Sicherheitsdienstes. Das visuelle Design orientiert sich am Enterprise-B2B-Stil von alfasecuritysoft.de (Navy/Weiß/Blau, Segoe UI/Inter, 14-px-Karten, blaue Primäraktionen). Kein Multi-Tenant-Konzept: Das Demo-Unternehmen verwaltet mehrere Kunden, Objekte und Mitarbeiter.
